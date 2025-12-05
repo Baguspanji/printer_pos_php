@@ -1,0 +1,42 @@
+{
+  "base-path": ".",
+  "chmod": "0755",
+  "directories": [
+    "src",
+    "config",
+    "api"
+  ],
+  "files": [
+    "index.php",
+    ".env.example",
+    "README.md"
+  ],
+  "finder": [
+    {
+      "name": "*.php",
+      "exclude": [
+        "Tests",
+        "tests",
+        "test"
+      ],
+      "in": [
+        "src",
+        "config",
+        "api"
+      ]
+    },
+    {
+      "name": "*.php",
+      "in": "vendor"
+    }
+  ],
+  "git-commit": "git-commit",
+  "git-version": "git-describe --all --always --dirty",
+  "main": "index.php",
+  "output": "build/printer-app.phar",
+  "replacements": {
+    "@git-commit@": "git-commit",
+    "@git-version@": "git-version"
+  },
+  "shebang": "#!/usr/bin/env php"
+}
