@@ -1,0 +1,17 @@
+{
+    "name": "pos/printer",
+    "description": "POS Printer connection using escpos-php library",
+    "require": {
+        "php": ">=7.2",
+        "mike42/escpos-php": "^3.0",
+        "vlucas/phpdotenv": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "POS\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    }
+}
